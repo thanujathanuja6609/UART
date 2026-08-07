@@ -1,0 +1,6 @@
+Time=20 RoadA=00 RoadB=10
+Time=70 RoadA=01 RoadB=10
+Time=90 RoadA=10 RoadB=00
+Time=140 RoadA=10 RoadB=01
+Time=160 RoadA=00 RoadB=10
+...
